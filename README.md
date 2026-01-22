@@ -25,12 +25,12 @@ Alternatively, download the script manually from GitHub.
 
 2. Make the script executable:
    ```bash
-   sudo chmod +x uninstall_rippling.sh
+   sudo chmod +x rippling.sh
    ```
 
 3. Run the script with root privileges:
    ```bash
-   sudo ./uninstall_rippling.sh
+   sudo ./rippling.sh
    ```
 
 4. Once completed, restart your system to finalize the removal process.
